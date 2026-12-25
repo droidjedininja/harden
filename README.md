@@ -43,4 +43,4 @@ By default the CSV loader accepts eligible `URL` rows. Harden checks each starti
 
 The TLS check reports the protocol and cipher negotiated by one connection. It cannot establish which other protocols or ciphers the server accepts. Reports can contain full response headers, including cookie values. Review them before sharing.
 
-Copyright © 2026 Freddie. All rights reserved.
+Copyright © 2026 digitaldefensehq. All rights reserved.

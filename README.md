@@ -1,5 +1,7 @@
 # Harden
 
+<img src="assets/harden-logo.png" alt="Harden logo" width="144">
+
 Harden audits HTTP security headers, cookie flags, and the TLS configuration observed when connecting to a web service. Use it on services you own or have permission to assess.
 
 ## Setup
